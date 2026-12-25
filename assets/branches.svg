@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="64" viewBox="0 -6 1080 64" id="still" role="img" aria-label="Public repositories">
+<style>
+svg:target *{animation:none!important}
+@media (prefers-reduced-motion:no-preference){
+ .traveler{animation:move 6s linear infinite}
+ .return{animation:move 9s linear reverse infinite}
+ @keyframes move{to{stroke-dashoffset:-600}}
+}
+</style>
+<path d="M0 26H1080M80 26q18-20 36-20H244q24 0 40 20M588 26q16 20 34 20H854q20 0 38-20" stroke="#268fa4" fill="none" stroke-width="3"/>
+<path class="traveler" d="M0 26H1080" stroke="#6de5db" fill="none" stroke-width="5.6" stroke-dasharray="23 577" stroke-linecap="round"/>
+<path class="return" d="M80 26q18-20 36-20H244q24 0 40 20H588q16 20 34 20H854q20 0 38-20" stroke="#a9d943" fill="none" stroke-width="4" stroke-dasharray="14 286" stroke-linecap="round"/>
+<g fill="#4ddac2" stroke="#147689" stroke-width="3"><circle cx="80" cy="26" r="7"/><circle cx="282" cy="26" r="7"/><circle cx="588" cy="26" r="7"/><circle cx="892" cy="26" r="7"/><circle cx="996" cy="26" r="7"/></g>
+<g fill="#c2fb73" stroke="#59a593" stroke-width="3"><circle cx="175" cy="7" r="5"/><circle cx="735" cy="45" r="5"/><circle cx="442" cy="26" r="8"/></g>
+</svg>

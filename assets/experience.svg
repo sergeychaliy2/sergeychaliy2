@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="1080" height="434" viewBox="0 0 1080 434" role="img" aria-labelledby="name description">
+<title id="name">Selected projects and roles, 2020–2026</title>
+<desc id="description">University XR from 2020 to 2025. Mobile games from 2023 to 2024. XR studio from 2023 to 2026. E-commerce backend from 2024 to 2026. Industrial XR from 2025. HTML5 games in 2026. Some projects ran in parallel.</desc>
+<defs>
+<clipPath id="bounds"><rect width="1080" height="434" rx="28"/></clipPath>
+<linearGradient id="desk" x2="1" y2="1"><stop stop-color="#0d1930"/><stop offset=".64" stop-color="#0b293b"/><stop offset="1" stop-color="#102047"/></linearGradient>
+<radialGradient id="shine"><stop stop-color="#30cfb6" stop-opacity=".28"/><stop offset="1" stop-color="#1290cb" stop-opacity="0"/></radialGradient>
+<style>
+svg:target *{animation:none!important}
+@media (prefers-reduced-motion:no-preference){
+.moving{animation:move 5.7s ease-in-out infinite}
+.latest{animation:pulse 2s ease-in-out infinite alternate}
+@keyframes move{0%,12%{stroke-dashoffset:76}86%,100%{stroke-dashoffset:-114}}
+@keyframes pulse{from{opacity:.13}to{opacity:.62}}
+}
+</style>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="1080" height="434" fill="url(#desk)"/><ellipse cx="1040" cy="374" rx="290" ry="252" fill="url(#shine)"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="600"><text fill="#cfe5ef" font-size="32" x="358" y="48" text-anchor="middle" letter-spacing="-1">2020</text>
+<path d="M306 61V410" stroke="#77abc8" stroke-opacity=".22"/>
+<text fill="#cfe5ef" font-size="32" x="463" y="48" text-anchor="middle" letter-spacing="-1">2021</text>
+<path d="M411 61V410" stroke="#77abc8" stroke-opacity=".22"/>
+<text fill="#cfe5ef" font-size="32" x="568" y="48" text-anchor="middle" letter-spacing="-1">2022</text>
+<path d="M516 61V410" stroke="#77abc8" stroke-opacity=".22"/>
+<text fill="#cfe5ef" font-size="32" x="673" y="48" text-anchor="middle" letter-spacing="-1">2023</text>
+<path d="M621 61V410" stroke="#77abc8" stroke-opacity=".22"/>
+<text fill="#cfe5ef" font-size="32" x="778" y="48" text-anchor="middle" letter-spacing="-1">2024</text>
+<path d="M726 61V410" stroke="#77abc8" stroke-opacity=".22"/>
+<text fill="#cfe5ef" font-size="32" x="883" y="48" text-anchor="middle" letter-spacing="-1">2025</text>
+<path d="M831 61V410" stroke="#77abc8" stroke-opacity=".22"/>
+<text fill="#cfe5ef" font-size="32" x="988" y="48" text-anchor="middle" letter-spacing="-1">2026</text>
+<path d="M936 61V410" stroke="#77abc8" stroke-opacity=".22"/>
+<path d="M1041 61V410M26 61H1041" stroke="#77abc8" stroke-opacity=".3"/><g transform="translate(0 89)">
+<text fill="#effcff" font-size="32" letter-spacing="-.7" x="30" y="10">University XR</text>
+<rect x="312" y="-10" width="724" height="20" rx="10" fill="#accdee" opacity=".09"/>
+<rect x="312" y="-11" width="567" height="22" rx="11" fill="#65e4de"/>
+<path d="M321 0h549" class="moving" pathLength="100" stroke="#fff" stroke-dasharray="9 185" stroke-dashoffset="18" stroke-opacity=".83" stroke-width="16" stroke-linecap="round" style="animation-delay:-0s"/>
+
+<circle cx="869" r="7" stroke="#65e4de" stroke-width="4" fill="#17344a"/>
+</g>
+<g transform="translate(0 138)">
+<text fill="#effcff" font-size="32" letter-spacing="-.7" x="30" y="10">Mobile games</text>
+<rect x="312" y="-10" width="724" height="20" rx="10" fill="#accdee" opacity=".09"/>
+<rect x="688" y="-11" width="129" height="22" rx="11" fill="#a8a2ff"/>
+<path d="M697 0h111" class="moving" pathLength="100" stroke="#fff" stroke-dasharray="9 185" stroke-dashoffset="18" stroke-opacity=".83" stroke-width="16" stroke-linecap="round" style="animation-delay:-1.1s"/>
+
+<circle cx="807" r="7" stroke="#a8a2ff" stroke-width="4" fill="#17344a"/>
+</g>
+<g transform="translate(0 187)">
+<text fill="#effcff" font-size="32" letter-spacing="-.7" x="30" y="10">XR studio</text>
+<rect x="312" y="-10" width="724" height="20" rx="10" fill="#accdee" opacity=".09"/>
+<rect x="723" y="-11" width="304" height="22" rx="11" fill="#ffb566"/>
+<path d="M732 0h286" class="moving" pathLength="100" stroke="#fff" stroke-dasharray="9 185" stroke-dashoffset="18" stroke-opacity=".83" stroke-width="16" stroke-linecap="round" style="animation-delay:-2.2s"/>
+
+<circle cx="1017" r="7" stroke="#ffb566" stroke-width="4" fill="#17344a"/>
+</g>
+<g transform="translate(0 236)">
+<text fill="#effcff" font-size="32" letter-spacing="-.7" x="30" y="10">Retail backend</text>
+<rect x="312" y="-10" width="724" height="20" rx="10" fill="#accdee" opacity=".09"/>
+<rect x="758" y="-11" width="269" height="22" rx="11" fill="#6bc6ff"/>
+<path d="M767 0h251" class="moving" pathLength="100" stroke="#fff" stroke-dasharray="9 185" stroke-dashoffset="18" stroke-opacity=".83" stroke-width="16" stroke-linecap="round" style="animation-delay:-3.3000000000000003s"/>
+
+<circle cx="1017" r="7" stroke="#6bc6ff" stroke-width="4" fill="#17344a"/>
+</g>
+<g transform="translate(0 285)">
+<text fill="#effcff" font-size="32" letter-spacing="-.7" x="30" y="10">Industrial XR</text>
+<rect x="312" y="-10" width="724" height="20" rx="10" fill="#accdee" opacity=".09"/>
+<rect x="898" y="-11" width="138" height="22" rx="11" fill="#bdff7b"/>
+<path d="M907 0h120" class="moving" pathLength="100" stroke="#fff" stroke-dasharray="9 185" stroke-dashoffset="18" stroke-opacity=".83" stroke-width="16" stroke-linecap="round" style="animation-delay:-4.4s"/>
+<circle class="latest" cx="1026" r="18" fill="#bdff7b" opacity=".21"/>
+<circle cx="1026" r="7" stroke="#bdff7b" stroke-width="4" fill="#17344a"/>
+</g>
+<g transform="translate(0 334)">
+<text fill="#effcff" font-size="32" letter-spacing="-.7" x="30" y="10">HTML5 games</text>
+<rect x="312" y="-10" width="724" height="20" rx="10" fill="#accdee" opacity=".09"/>
+<rect x="1020" y="-11" width="16" height="22" rx="11" fill="#59f2c4"/>
+
+<circle class="latest" cx="1028" r="18" fill="#59f2c4" opacity=".21"/>
+<circle cx="1028" r="7" stroke="#59f2c4" stroke-width="4" fill="#17344a"/>
+</g>
+</g>
+</g>
+</svg>

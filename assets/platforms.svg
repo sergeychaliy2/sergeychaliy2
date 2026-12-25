@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="1080" height="264" viewBox="0 0 1080 264" role="img" aria-labelledby="name description">
+<title id="name">Games, XR, mobile and web</title>
+<desc id="description">A controller, a mixed reality headset, a phone and a web browser.</desc>
+<defs>
+<clipPath id="bounds"><rect width="1080" height="264" rx="28"/></clipPath>
+<linearGradient id="canvas" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#0b1c32"/><stop offset=".48" stop-color="#0f2c42"/><stop offset="1" stop-color="#201e43"/></linearGradient>
+<linearGradient id="pad" x2=".28" y2="1"><stop stop-color="#eafffb"/><stop offset=".39" stop-color="#9bf2e6"/><stop offset="1" stop-color="#3691b4"/></linearGradient>
+<linearGradient id="chrome" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".53" stop-color="#b6bfeb"/><stop offset="1" stop-color="#7064bf"/></linearGradient>
+<linearGradient id="lens" x2=".8" y2="1"><stop stop-color="#8758f8"/><stop offset=".5" stop-color="#3a2a82"/><stop offset="1" stop-color="#141942"/></linearGradient>
+<linearGradient id="sunset" x2=".3" y2="1"><stop stop-color="#6222b9"/><stop offset=".62" stop-color="#ff7a91"/><stop offset="1" stop-color="#ffdc74"/></linearGradient>
+<linearGradient id="web" x2="1" y2="1"><stop stop-color="#5caeb2"/><stop offset="1" stop-color="#3955bb"/></linearGradient>
+<radialGradient id="mint"><stop stop-color="#11c7ae" stop-opacity=".44"/><stop offset="1" stop-color="#11c7ae" stop-opacity="0"/></radialGradient>
+<radialGradient id="blue"><stop stop-color="#7654fe" stop-opacity=".54"/><stop offset="1" stop-color="#7654fe" stop-opacity="0"/></radialGradient>
+<radialGradient id="rose"><stop stop-color="#ed6678" stop-opacity=".52"/><stop offset="1" stop-color="#ed6678" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="7" cy="12" r="1.5" fill="#70e7ee" opacity=".14"/></pattern>
+<path id="shine" d="M-11 0Q-1-1 0-11Q1-1 11 0Q1 1 0 11Q-1 1-11 0" fill="#f3feff"/>
+<style>
+svg:target *{animation:none!important}
+@media (prefers-reduced-motion:no-preference){
+.hover{animation:hover 5.2s ease-in-out infinite}
+.slow{animation-delay:-2.2s;animation-duration:6.5s}
+.tap{animation:tap 2.8s ease-in-out infinite}
+.hot{animation:hot 3s ease-in-out infinite alternate}
+.star{animation:glow 2.6s ease-in-out infinite alternate}
+.delay{animation-delay:-1.9s}
+.rail{animation:sweep 3.4s ease-in-out infinite}
+@keyframes hover{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes tap{0%,25%,45%,100%{transform:translate(0,0)}35%{transform:translate(-3px,3px)}}
+@keyframes hot{0%,22%{opacity:.42}69%,100%{opacity:1}}
+@keyframes glow{0%,20%{opacity:.18}80%,100%{opacity:.95}}
+@keyframes sweep{0%,100%{transform:translateX(-11px)}50%{transform:translateX(12px)}}
+}
+</style>
+</defs>
+<g clip-path="url(#bounds)">
+<path fill="url(#canvas)" d="M0 0h1080v264H0z"/>
+<path fill="url(#dots)" d="M0 0h1080v264H0z"/>
+<ellipse cx="148" cy="111" rx="164" ry="138" fill="url(#mint)"/><ellipse cx="148" cy="180" rx="75" ry="8" fill="#030f20" opacity=".35"/>
+<ellipse cx="410" cy="111" rx="164" ry="138" fill="url(#blue)"/><ellipse cx="410" cy="180" rx="75" ry="8" fill="#030f20" opacity=".35"/>
+<ellipse cx="671" cy="111" rx="164" ry="138" fill="url(#rose)"/><ellipse cx="671" cy="180" rx="75" ry="8" fill="#030f20" opacity=".35"/>
+<ellipse cx="932" cy="111" rx="164" ry="138" fill="url(#mint)"/><ellipse cx="932" cy="180" rx="75" ry="8" fill="#030f20" opacity=".35"/>
+<g transform="translate(149 108) rotate(-8)">
+<g class="hover">
+<path d="M-85 29Q-77-47-48-47H48Q75-47 86 29C96 66 66 80 46 55L29 37H-29L-46 55C-65 81-96 67-85 29" fill="#23506e" stroke="#092440" stroke-width="4"/>
+<path d="M-85 20Q-77-55-48-55H48Q75-55 86 20C96 57 66 70 46 44L28 25H-28L-46 44C-65 70-96 58-85 20" fill="url(#pad)"/>
+<path d="M-54-9H-22M-38-25V7" stroke="#0a3456" stroke-width="12" stroke-linecap="round"/>
+<circle cx="30" cy="0" r="10" fill="#314477"/><circle cx="50" cy="-19" r="11" fill="#1e5b7e"/>
+<circle cx="30" cy="-2" r="9" fill="#fb6283"/>
+<circle class="tap" cx="50" cy="-22" r="10" fill="#c8ff6a"/>
+<path d="M-9-33H8" stroke="#357792" stroke-width="5.6" stroke-linecap="round"/>
+<circle cy="3" r="10" fill="#1a536b"/><circle cy="1" r="6.4" fill="#407899"/>
+</g></g>
+<g transform="translate(409 108) rotate(6)">
+<g class="hover slow">
+<path d="M-66-9C-66-82 68-82 68-9" fill="none" stroke="#433881" stroke-width="27"/>
+<path d="M-66-14C-66-84 68-84 68-14" fill="none" stroke="url(#chrome)" stroke-width="19"/>
+<path d="M0-29Q-5-51 9-63" stroke="#b6bbe9" stroke-width="18" fill="none"/>
+<path d="M-85-7Q-85-35-58-35H58Q85-35 85-7V28C85 63 42 65 22 51L9 41Q0 35-9 41L-22 51C-42 65-85 63-85 28Z" fill="#4a5097"/>
+<path d="M-85-13Q-85-41-58-41H58Q85-41 85-13V21C85 56 42 58 22 44L9 34Q0 28-9 34L-22 44C-42 58-85 56-85 21Z" fill="url(#chrome)"/>
+<path d="M-73-9Q-73-30-52-30H52Q73-30 73-9V17C73 44 43 43 27 33L13 24Q0 16-13 24L-27 33C-43 43-73 44-73 17Z" fill="url(#lens)"/>
+<path d="M-57-14Q-55-20-45-20H-5" fill="none" stroke="#dbc8ff" stroke-width="3" stroke-linecap="round"/>
+<g fill="#0c123a" stroke="#7d70cd" stroke-width="2.6"><circle cx="-50" cy="12" r="9"/><circle cx="50" cy="12" r="9"/></g>
+<circle class="hot" cy="-1" r="4.7" fill="#91ffda"/>
+</g></g>
+<g transform="translate(673 103) rotate(10)">
+<g class="hover">
+<rect x="-45" y="-75" width="95" height="158" rx="21" fill="#a5537e"/>
+<rect x="-47" y="-78" width="94" height="158" rx="20" fill="#171d3d" stroke="#ffe0bf" stroke-width="4.8"/>
+<rect x="-40" y="-71" width="80" height="144" rx="14" fill="url(#sunset)"/>
+<rect x="-16" y="-69" width="32" height="8" rx="4" fill="#201d40"/>
+<circle class="hot" cy="10" r="24" fill="#ffef94"/>
+<path d="M-40 27-22 11-2 28 17 9 40 22V54H-40Z" fill="#b84a89"/>
+<path d="M-40 59V41L-8 26 6 36 40 18V59Q40 73 26 73H-26Q-40 73-40 59Z" fill="#462867"/>
+<path d="M-14 65H14" stroke="#fef4ef" stroke-width="3.3" stroke-linecap="round"/>
+<circle cx="-23" cy="-44" r="2" fill="#fff"/><circle cx="26" cy="-29" r="2.2" fill="#fff"/>
+</g></g>
+<g transform="translate(930 107) rotate(-5)">
+<g class="hover slow">
+<rect x="-88" y="-55" width="176" height="128" rx="18" fill="url(#web)"/>
+<rect x="-88" y="-63" width="176" height="128" rx="18" fill="#92f0e2"/>
+<path d="M-81-32H81V43Q81 58 67 58H-67Q-81 58-81 43Z" fill="#102c4c"/>
+<circle cx="-68" cy="-47" r="5" fill="#005675"/><circle cx="-52" cy="-47" r="5" fill="#0b8494"/><circle cx="-36" cy="-47" r="5" fill="#30adab"/>
+<path d="M-29-8-52 12-29 31M29-8 52 12 29 31" fill="none" stroke="#75f8e9" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M10-15-10 38" stroke="#ccff82" stroke-width="8" stroke-linecap="round"/>
+<g class="rail"><path d="M52 24 61 74 72 61 84 78 93 71 80 55 96 53Z" fill="#f3fbff" stroke="#122d43" stroke-width="3.5"/></g>
+</g></g>
+<use href="#shine" class="star" x="51" y="46"/><use href="#shine" class="star delay" x="278" y="130"/><use href="#shine" class="star" x="506" y="59"/><use href="#shine" class="star delay" x="584" y="118"/><use href="#shine" class="star" x="768" y="77"/><use href="#shine" class="star delay" x="1031" y="48"/>
+<g fill="#eefaff" font-size="41" font-weight="700" font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle" letter-spacing="-1"><text x="148" y="236">Games</text><text x="410" y="236">XR</text><text x="671" y="236">Mobile</text><text x="932" y="236">Web</text></g>
+</g>
+</svg>
